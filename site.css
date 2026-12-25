@@ -1,0 +1,55 @@
+@font-face{font-family:SourceSerif;font-weight:200 900;src:url(fonts/source-serif-4-latin-wght-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:SourceSerif;font-weight:200 900;font-style:italic;src:url(fonts/source-serif-4-latin-wght-italic.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:#151515;overflow-wrap:break-word}
+.skip{position:absolute;left:-9999px}
+.skip:focus{position:static;display:inline-block;margin:8px}
+.page{max-width:930px;margin:0 auto;padding:56px 24px 64px;font:17.5px/1.56 SourceSerif,Georgia,serif;display:grid;grid-template-columns:186px minmax(0,1fr);gap:0 58px;align-items:start}
+.page p{margin:0 0 .85em;text-wrap:pretty}
+.page a{color:#143fa1;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+.page a:hover{text-decoration-thickness:2px}
+.page a:focus-visible{outline:2px solid #151515;outline-offset:2px}
+.page header{position:sticky;top:24px;display:flex;flex-direction:column}
+.photo{display:block;width:186px;height:226px;object-fit:cover;object-position:50% 25%;order:-1}
+.page .name{font-size:1.42em;font-weight:700;line-height:1.15;margin:14px 0 .6em}
+.page .name a{color:inherit;text-decoration:none}
+.page .name a:hover{text-decoration:underline}
+.page nav{font-size:.95em}
+.page nav div{margin-bottom:.9em}
+.page nav span{display:block;margin-bottom:.12em}
+.page nav i{display:none;font-style:normal}
+.page nav b{font-weight:400}
+.page main>p:first-child,.intro p:first-child{margin-top:-.32em}
+.page main h1{font-size:1.75em;line-height:1.15;margin:-.12em 0 .75em}
+.page h2{font-size:1.2em;line-height:1.3;margin:1.7em 0 .4em}
+.page h1+section h2{margin-top:0}
+.intro p:last-child{margin-bottom:0}
+.links a{margin-right:1.1em;white-space:nowrap}
+.pubs{list-style:none;margin:0 0 .85em;padding:0}
+.pubs li{margin:0 0 .85em}
+.pubs span,.page dd span{display:block;font-size:.92em;line-height:1.45}
+.page dl{margin:0}
+.page dl div{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:0 1em;margin-bottom:.6em}
+.page dd{margin:0}
+.cats{float:right;width:92px;height:auto;margin:.2em 0 .4em 26px}
+.page footer{clear:both;margin-top:30px;font-size:.88em;font-style:italic}
+@media (max-width:760px){
+ .page{display:block;max-width:628px;padding:36px 20px 48px}
+ .page header{position:static;display:block;text-align:center}
+ .page .name{font-size:1.9em;margin:0}
+ .photo{width:138px;height:138px;margin:14px auto 16px}
+ .page:not(.home) .photo{display:none}
+ .page:not(.home) .name{font-size:1.5em;margin-bottom:.5em}
+ .page nav{border:solid #8a8a8a;border-width:1px 0;padding:7px 0;margin-bottom:1.5em;font-size:1em;line-height:1.65}
+ .page nav div{margin:0}
+ .page nav span{display:inline;white-space:nowrap}
+ .page nav i{display:inline}
+ .page main>p:first-child,.intro p:first-child{margin-top:0}
+ .pubs{list-style:disc;padding-left:1.3em}
+ .page footer{border-top:1px solid #8a8a8a;padding-top:10px;text-align:center}
+}
+@media print{.page{display:block;padding:0;font-size:11pt}.page header{position:static}.page nav{display:none}}
+.page figure{margin:1.6em 0}
+.page figure img{display:block;width:100%;height:auto;border:1px solid #cfcfcf}
+.page figcaption{font-size:.88em;line-height:1.45;margin-top:.5em}

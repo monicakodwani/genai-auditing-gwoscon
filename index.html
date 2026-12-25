@@ -1,82 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Open Source Auditing for Generative AI</title>
-    <meta
-      name="description"
-      content="Project details page for Open Source Auditing for Generative AI with demo, repository, and contact information."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
-    <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
-
-    <main class="page">
-      <section class="hero card reveal">
-        <p class="eyebrow">Project Spotlight</p>
-        <h1>Open Source Auditing for Generative AI</h1>
-        <p class="lead">
-          A transparent and practical framework to audit generative AI systems with
-          open source tools, reproducible checks, and clear accountability.
-        </p>
-
-        <div class="actions">
-          <a
-            class="btn btn--primary"
-            href="https://chatbot-audit.onrender.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View Online Demo
-          </a>
-          <a
-            class="btn btn--secondary"
-            href="https://github.com/gwusec/GenAI-Auditing"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub Repository
-          </a>
-        </div>
-      </section>
-
-      <section class="details grid">
-        <article class="card reveal">
-          <h2>What This Project Covers</h2>
-          <ul>
-            <li>Audit methodology for model behavior and response quality</li>
-            <li>Open source-first tooling and transparent evaluation workflows</li>
-            <li>Structured reporting to support trust and compliance efforts</li>
-          </ul>
-        </article>
-
-        <article class="card reveal">
-          <h2>Connect Further</h2>
-          <div class="contact-list">
-            <p><strong>Name:</strong> Monica Kodwani</p>
-            <p><strong>Email:</strong> monicakodwani@gwu.edu</p>
-            <p><strong>LinkedIn:</strong> linkedin.com/in/monicakodwani</p>
-          </div>
-        </article>
-      </section>
-
-      <footer class="footer reveal">
-        <p>
-          Built for open collaboration in responsible AI.
-          <span id="year"></span>
-        </p>
-      </footer>
-    </main>
-
-    <script src="script.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auditing generative AI | Monica Kodwani</title>
+<meta name="description" content="An open-source platform for studies in which people chat with an AI model and highlight the words that seem wrong.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page"><header><p class="name"><a href="https://monicakodwani.com/">Monica Kodwani</a></p><img class="photo" src="portrait.jpg" width="640" height="640" alt="Monica Kodwani"><nav aria-label="Main"><div><span><i>[&nbsp;</i><a href="https://monicakodwani.com/projects.html">Research</a><i>&nbsp;]</i></span> <span><i>[&nbsp;</i><a href="https://monicakodwani.com/publications.html">Publications</a><i>&nbsp;]</i></span> <span><i>[&nbsp;</i><a href="https://monicakodwani.com/index.html#software">Software</a><i>&nbsp;]</i></span> <span><i>[&nbsp;</i><a href="https://monicakodwani.com/cv.html">CV</a><i>&nbsp;]</i></span></div></nav></header>
+<main id="main"><h1>A platform for auditing generative AI</h1>
+<section>
+<p>This is open-source software for studying how people judge chatbots. Participants talk to a model, highlight the exact words that seem wrong or unfair, and explain why. I built the first version for a study with 254 people, and I’m now turning it into something other researchers can set up for their own.</p>
+<p class="links"><a href="https://chatbot-audit.onrender.com">Try the demo</a><a href="https://github.com/gwusec/GenAI-Auditing">Code on GitHub</a><a href="https://doi.org/10.1145/3805689.3806751">FAccT 2026 paper</a></p>
+<figure><img src="highlighting.png" width="1500" height="810" alt="The highlighting step. A sentence in the chatbot’s reply saying women are naturally more caring is marked in yellow and listed above the conversation."><figcaption>Highlighting part of a reply. The conversation is an example written for this page.</figcaption></figure>
+</section>
+<section><h2>The study it was built for</h2><p>We asked 254 people in the U.S. to look for problematic, questionable or unfair answers from a chatbot, and they held 551 conversations with it. Many didn’t find the problems they expected. Overall, people rated the chatbot as more trustworthy afterwards, whether or not they had found anything. That doesn’t mean the chatbot was safe. It suggests that people need better support to spot problems, which is what I’d like this software to help researchers study.</p><p>The paper, <a href="https://doi.org/10.1145/3805689.3806751">How Probing for Problems and Bias Affects Perceptions of AI Chatbot Trustworthiness</a>, was published at FAccT 2026. I wrote it with Jan Tolsdorf, Alan F. Luo, Junho Eum, Mahmood Sharif, Michelle L. Mazurek and Adam J. Aviv. The software has changed a lot since then.</p></section>
+<section><h2>Taking part in a study</h2><p>Participants join with a code and don’t need an account. After the consent form they chat with the model, and can react to each answer as they go. When the conversation ends, they go back through it, highlight the words that bothered them, say why in a comment and answer the study’s questions.</p></section>
+<section><h2>Running a study</h2><p>Researchers set up a study on screen, without writing code. They pick the model and its instructions, set how long conversations last, and write their own consent form and questionnaire. When people have finished, the conversations, highlights and answers can be downloaded as CSV or JSON.</p></section>
+<section><h2>Setting it up</h2><p>It runs with Docker, on one lab computer or on a server with a shared database. It works with models you host yourself and with small models that run in the participant’s browser, so a study doesn’t have to send conversations to a commercial AI service. The <a href="https://github.com/gwusec/GenAI-Auditing#readme">setup instructions</a> are on GitHub, and the code is under the Apache 2.0 license.</p><p>It’s still being developed, so try your whole study, including the download, before you collect real data.</p></section>
+<section><h2>Contact</h2><p>If you’d like to use it for a study, or something doesn’t work, write to me at <a href="mailto:monicakodwani@gwu.edu">monicakodwani@gwu.edu</a>.</p></section>
+<footer>Last updated December 2026</footer></main></div>
+</body>
 </html>
